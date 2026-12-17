@@ -1,0 +1,41 @@
+name: Publish v2.1.2 Installers
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-v212.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download verified v2.1.2 Windows & macOS installers
+        run: |
+          mkdir -p release-files
+          curl -fSL -o release-files/Bisik-Stealth-Setup-Windows.exe https://github.com/renxlice/bisik-stealth/releases/download/v2.1.2/Bisik-Stealth-Setup-Windows.exe
+          curl -fSL -o release-files/Bisik-Stealth-macOS-arm64.dmg https://github.com/renxlice/bisik-stealth/releases/download/v2.1.2/Bisik-Stealth-macOS-arm64.dmg
+          curl -fSL -o release-files/Bisik-Stealth-macOS-x64.dmg https://github.com/renxlice/bisik-stealth/releases/download/v2.1.2/Bisik-Stealth-macOS-x64.dmg
+          ls -lh release-files/
+
+      - name: Create Official Release v2.1.2 on renxlice/bisik-releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2.1.2
+          target_commitish: main
+          name: Bisik. Desktop Standalone v2.1.2
+          body: |
+            Official release of **Bisik. Desktop Standalone & Clean Presenter View (v2.1.2)** for Windows & macOS.
+
+            ### Highlights
+            - 100% Standalone for Zoom Desktop, Discord, Microsoft Teams, VooV & Webex (no Chrome required)
+            - Native System Audio Loopback + Microphone capture (no captions/CC needed)
+            - Local 120+ page PDF/DOCX indexing & KaTeX math rendering
+            - Clean Presenter View (`WDA_EXCLUDEFROMCAPTURE` Windows / `NSWindowSharingNone` macOS)
+            - Server-signed 3-Month Free Plan (90 days) & instant 1-laptop unified Bisik. Pro sync with Chrome Extension
+          files: |
+            release-files/Bisik-Stealth-Setup-Windows.exe
+            release-files/Bisik-Stealth-macOS-arm64.dmg
+            release-files/Bisik-Stealth-macOS-x64.dmg
