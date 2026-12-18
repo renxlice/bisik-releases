@@ -1,9 +1,9 @@
 # Bisik. — Official Desktop Releases (Windows & macOS)
 
-[![Website](https://img.shields.io/badge/Website-bisik--web--4vj.pages.dev-D94E1F)](https://bisik-web-4vj.pages.dev)
+[![Website](https://img.shields.io/badge/Website-usebisik.com-D94E1F)](https://usebisik.com)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Bisik.%20Extension-1C1917)](https://chromewebstore.google.com/detail/gplopjghkoaokdkboilkjchlpmbgblga)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%2010%2F11%20%7C%20macOS%20(M1--M4%20%26%20Intel)-1565C0)](#direct-downloads)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--PII-2E7D32)](https://bisik-web-4vj.pages.dev/privacy)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--PII-2E7D32)](https://usebisik.com/privacy)
 
 Official binary distribution portal for **Bisik. Desktop Standalone & Clean Presenter View** by **Rynertia Arc Tech**.
 
@@ -29,12 +29,12 @@ Install the official **[Bisik. Chrome Extension](https://chromewebstore.google.c
 ## Quick Start (30 Seconds)
 
 1. **Install** the `.exe` (Windows) or drag the app from `.dmg` into **Applications** (macOS).
-2. **Choose Your Plan:** Start with the **3-Month Free Plan (90 days)** or enter your **Bisik. Pro** license code from [Mayar.id](https://rynertia-arc-tech.myr.id/pl/bisik-pro-asisten-rapat-presentasi-google-meet-lisensi-v2).
-3. **Connect Your API Key:** Open **Settings** and paste your free [Google Gemini](https://aistudio.google.com/apikey) and/or [Groq](https://console.groq.com/keys) API key *(adding a free Groq key enables <0.5s Whisper voice transcription for desktop calls)*.
+2. **Choose Your Plan:** Start immediately with the **3-Month Free Plan (90 days, no credit card)** — or enter your **Bisik. Pro** license key when available.
+3. **Connect Your API Key:** Open **Settings** and paste your free [Google Gemini](https://aistudio.google.com/apikey) and/or [Groq](https://console.groq.com/keys) API key — or use **DeepSeek**, **Alibaba Qwen (with Qwen3-ASR)**, or **Moonshot Kimi** directly in Mainland China without a VPN *(adding a Groq or Qwen key enables <0.5s live desktop voice transcription)*.
 4. **Upload Docs (Optional):** Add PDF, DOCX, TXT, MD, or CSV files (120+ pages indexed 100% locally) plus Additional Notes.
 5. **Press Start Listening** (`Alt+S`) — use `Alt+H` to hide/show and `Alt+Q` to answer immediately.
 
-Full step-by-step guide: **[bisik-web-4vj.pages.dev/setup](https://bisik-web-4vj.pages.dev/setup)**
+Full step-by-step guide: **[usebisik.com/setup](https://usebisik.com/setup)**
 
 ---
 
@@ -43,14 +43,17 @@ Full step-by-step guide: **[bisik-web-4vj.pages.dev/setup](https://bisik-web-4vj
 - **100% Local-First & Zero-PII:** Your uploaded documents, notes, transcripts, and API keys never touch Rynertia Arc Tech servers.
 - **No Bot Joins Your Call:** Bisik. runs locally on your machine with zero meeting bots.
 - **Clean Presenter View:** Protected at the OS compositor level so your notes never appear in shared screens.
-- Read our full **[Privacy Policy](https://bisik-web-4vj.pages.dev/privacy)** and **[Security Policy](./SECURITY.md)**.
+- Read our full **[Privacy Policy](https://usebisik.com/privacy)** and **[Security Policy](./SECURITY.md)**.
 
 ---
 
 ## Support & Official Links
 
-- **Official Website:** https://bisik-web-4vj.pages.dev
-- **30-Second Setup Guide:** https://bisik-web-4vj.pages.dev/setup
+- **Official Website:** https://usebisik.com
+- **English / 中文 Portals:** https://usebisik.com/en/ · https://usebisik.com/zh/
+- **30-Second Setup Guide:** https://usebisik.com/setup
+- **Clean Presenter View:** https://usebisik.com/en/clean-presenter-view
+- **Zero-Bot Comparison:** https://usebisik.com/en/vs-otter-fireflies-cluely
 - **Chrome Web Store:** https://chromewebstore.google.com/detail/gplopjghkoaokdkboilkjchlpmbgblga
 - **Instagram Support:** [@rynertiaarc](https://www.instagram.com/rynertiaarc)
 
